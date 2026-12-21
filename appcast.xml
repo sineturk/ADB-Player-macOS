@@ -3,12 +3,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><title>ADB Player macOS</title>
 <sparkle:bundleIdentifier>com.altyazidb.adbplayer</sparkle:bundleIdentifier>
-<item><title>ADB Player 0.7.2</title><sparkle:version>52</sparkle:version>
-<sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+<item><title>ADB Player 0.7.3</title><sparkle:version>54</sparkle:version>
+<sparkle:shortVersionString>0.7.3</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:format="plain-text"><![CDATA[TR|ADB Player artık güncellemeleri GitHub üzerinden denetleyebilir.
-EN|ADB Player can now check GitHub for updates.]]></description>
-<link>https://github.com/sineturk/ADB-Player-macOS/releases</link></item></channel></rss><!-- sparkle-signatures:
-edSignature: PPrbxEH9HxTrPlEB5J9r+Pe3vqnZO5WZcfoiopJij54WOCsqsOoRPYwXsfXnq54hnt4HOtmbV6EwmMFx/ZLWDw==
-length: 976
+<description sparkle:format="plain-text"><![CDATA[TR|Mac için ilk açık beta. Harici ses, alt yazı araçları ve ADB Cloud eşitlemesi.
+EN|First public Mac beta with external audio, subtitle tools and ADB Cloud sync.]]></description>
+<enclosure url="https://github.com/sineturk/ADB-Player-macOS/releases/download/v0.7.3-beta.2/ADB-Player-0.7.3-54-arm64.zip" length="143423198" type="application/octet-stream" sparkle:edSignature="yCTjtu5wAP7KQgmnYi3iSt75B8IUoEGUptaTz6ga15OHw6m1vUkssKbEAxUBdfcgVeRwybGFQyKdC7dgMYMwAQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: dt8eNgeVmn6Sqw6Rl7o/xenza7igP5IXgfmKskRljX6QEOvMdvi1igWSvx94/MiOXB1OB7+Fmqonf+bJnYkMCQ==
+length: 1259
 -->
